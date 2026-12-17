@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Café Bruma | Cafetería artesanal en Costa Rica</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Young+Serif&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <section class="escena" id="escena">
+      <div class="fija">
+        <header>
+          <h1>Café Bruma</h1>
+          <p>Café artesanal de Costa Rica</p>
+        </header>
+        <canvas id="lienzo" role="img" aria-label="Taza de cerámica sobre una mesa de madera que se llena de espresso"></canvas>
+        <div class="accion">
+          <p id="pista">Bajá para servir tu café</p>
+          <a class="boton" id="verMenu" href="#menu">Ver menú</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque" id="menu">
+      <h2>Menú</h2>
+      <div class="columnas">
+        <div>
+          <h3>Cafés</h3>
+          <ul>
+            <li><span>Espresso</span><b>₡1 200</b></li>
+            <li><span>Chorreado de la casa</span><b>₡1 500</b></li>
+            <li><span>Capuchino</span><b>₡2 200</b></li>
+            <li><span>Latte</span><b>₡2 400</b></li>
+            <li><span>Cold brew</span><b>₡2 500</b></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Repostería</h3>
+          <ul>
+            <li><span>Queque de banano</span><b>₡1 600</b></li>
+            <li><span>Empanada de chiverre</span><b>₡1 400</b></li>
+            <li><span>Croissant de mantequilla</span><b>₡1 800</b></li>
+            <li><span>Cheesecake de maracuyá</span><b>₡2 800</b></li>
+          </ul>
+        </div>
+      </div>
+      <p class="nota">Precios de ejemplo.</p>
+    </section>
+
+    <section class="bloque visita" id="visita">
+      <h2>Visitanos</h2>
+      <div class="columnas">
+        <div>
+          <h3>Horario</h3>
+          <p><mark>[REEMPLAZAR HORARIO: lunes a sábado, 0:00 a 0:00]</mark></p>
+        </div>
+        <div>
+          <h3>Ubicación</h3>
+          <address><mark>[REEMPLAZAR DIRECCIÓN: señas exactas, cantón, provincia]</mark></address>
+        </div>
+      </div>
+      <p>Teléfono: <mark id="telefono">[REEMPLAZAR TELÉFONO: +506 0000-0000]</mark></p>
+      <a class="boton" id="whatsapp" href="#visita">Pedir por WhatsApp</a>
+      <p id="aviso" role="status"></p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
